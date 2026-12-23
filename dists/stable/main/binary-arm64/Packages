@@ -152,6 +152,25 @@ Description: prints a Wikilayer page, wiki or chat in the terminal
 
 Package: wlget
 Architecture: arm64
+Version: 0.12.2
+Priority: optional
+Section: utils
+Maintainer: Wikilayer <info@wikilayer.org>
+Installed-Size: 7361
+Depends: ca-certificates
+Filename: pool/main/w/wlget/wlget_0.12.2_arm64.deb
+Size: 3143124
+MD5sum: 63597702e911c79e36037d3f149c840d
+SHA1: f66db465fadbce1c20a47c7cc4dc321ada69581f
+SHA256: adf7621ed0ce8033121d0fd25a69e52d7f2083dde0670b27e65a7700591f9cfc
+SHA512: 69404eb7b1fe167de95123a9ee5e524a8b41b30ff2f33054200f86778b6ea72a5e3caa4eef03d1932530d505660d79f2f6edcd1e2d46b8e64c8417183684250e
+Homepage: https://github.com/wikilayer/wlget
+Description: prints a Wikilayer page, wiki or chat in the terminal
+ wlget reads a Wikilayer address and prints what a browser signed in to your
+ account would get there: a page as Markdown, a chat message as it arrives.
+
+Package: wlget
+Architecture: arm64
 Version: 0.2.2
 Priority: optional
 Section: utils
